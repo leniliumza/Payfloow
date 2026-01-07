@@ -1,0 +1,6 @@
+{
+  "ENV": "staging",
+  "API_BASE_URL": "https://api-staging.example.com",
+  "ENABLE_VERBOSE_LOGS": true,
+  "ALLOW_MOCK_DATA": false
+}

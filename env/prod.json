@@ -1,0 +1,6 @@
+{
+  "ENV": "prod",
+  "API_BASE_URL": "https://api.example.com",
+  "ENABLE_VERBOSE_LOGS": false,
+  "ALLOW_MOCK_DATA": false
+}

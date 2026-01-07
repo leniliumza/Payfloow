@@ -1,0 +1,6 @@
+{
+    "ENV": "dev",
+    "API_BASE_URL": "https://api-dev.example.com",
+    "ENABLE_VERBOSE_LOGS": true,
+    "ALLOW_MOCK_DATA": true
+}
