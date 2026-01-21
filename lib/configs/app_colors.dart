@@ -11,15 +11,3 @@ class AppColors {
   static Color pendincAccent = const Color.fromRGBO(200, 125, 60, 1);
   static Color overdueColor = const Color.fromRGBO(200, 20, 20, 1);
 }
-
-ThemeData primaryTheme = ThemeData(
-  // setting the default color of the app to primaryColor
-  colorScheme: ColorScheme.fromSeed(
-    seedColor: AppColors.primaryColor,
-  ),
-
-  // scaffold color
-  scaffoldBackgroundColor: AppColors.secondaryAccent,
-
-  //
-);
